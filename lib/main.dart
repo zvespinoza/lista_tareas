@@ -12,13 +12,13 @@ class MainApp extends StatelessWidget {
     return MaterialApp(
       home: Scaffold(
         appBar: AppBar(
-          title: const Text('Lista de Tareas ISTLT'),
+          title: Text('Lista de Tareas ISTLT'),
           backgroundColor: Colors.red,
           foregroundColor: Colors.white,
         ),
         
         body: ListView(
-          padding: const EdgeInsets.all(10),
+          padding: EdgeInsets.all(10),
           children: [
 
             Card(
